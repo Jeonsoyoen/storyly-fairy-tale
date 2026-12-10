@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#8fc7e8"/><stop offset=".58" stop-color="#f8e7c9"/><stop offset="1" stop-color="#f5d8ad"/></linearGradient>
+ <linearGradient id="hill1" x2="0" y2="1"><stop stop-color="#b6c982"/><stop offset="1" stop-color="#668d4e"/></linearGradient>
+ <linearGradient id="hill2" x2="0" y2="1"><stop stop-color="#d2d88e"/><stop offset="1" stop-color="#829d55"/></linearGradient>
+ <linearGradient id="castle" x2="0" y2="1"><stop stop-color="#fff0d2"/><stop offset="1" stop-color="#c99568"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1600" height="1000" fill="url(#sky)"/>
+<g fill="#fff8e9" opacity=".9" filter="url(#blur)">
+ <ellipse cx="150" cy="135" rx="170" ry="60"/><ellipse cx="270" cy="120" rx="110" ry="62"/>
+ <ellipse cx="1040" cy="110" rx="180" ry="48"/><ellipse cx="1170" cy="105" rx="100" ry="55"/>
+ <ellipse cx="1450" cy="235" rx="150" ry="45"/>
+</g>
+<g fill="#fffaf0" opacity=".75">
+ <path d="M-70 200q45-72 110-26 35-62 93-12 75-12 86 52 66 23 39 72H-70z"/>
+ <path d="M930 165q30-54 85-24 32-55 88-10 57-7 69 47 50 20 26 56H930z"/>
+</g>
+<!-- distant mountains -->
+<path d="M0 510Q180 360 350 470T700 445Q900 300 1080 450T1400 405L1600 470V1000H0Z" fill="#a9b77c" opacity=".72"/>
+<path d="M0 560Q220 390 420 535T820 500Q1080 350 1270 500T1600 460V1000H0Z" fill="#d1d18b" opacity=".8"/>
+<!-- left castle -->
+<g transform="translate(52 250)">
+ <path d="M45 390V95h95v-45h55v45h40v295z" fill="url(#castle)" stroke="#a77a5c" stroke-width="5"/>
+ <path d="M32 110l60-62 60 62zM130 55l38-53 40 53zM205 110l45-57 48 57z" fill="#a85e4e"/>
+ <path d="M73 185h30v62H73zM153 160h28v60h-28zM218 185h24v62h-24z" fill="#7da2a0"/>
+ <path d="M105 390V290q0-45 38-45t38 45v100" fill="#8e6251"/>
+ <path d="M0 390h310v24H0z" fill="#b27e5b"/>
+ <path d="M55 105h20v30H55zM215 105h20v30h-20z" fill="#f7dfae"/>
+</g>
+<!-- rolling hills -->
+<path d="M0 570Q220 470 440 590T870 560Q1190 420 1600 560V1000H0Z" fill="url(#hill1)"/>
+<path d="M0 690Q250 560 500 680T990 640Q1300 530 1600 650V1000H0Z" fill="url(#hill2)"/>
+<path d="M0 800Q300 650 590 780T1120 735Q1400 670 1600 750V1000H0Z" fill="#8aa75c"/>
+<!-- sunlit meadow strokes -->
+<g fill="none" stroke="#e5df9e" stroke-width="8" opacity=".55">
+ <path d="M80 710q170-100 310-50M180 810q200-90 360-35M1050 700q180-110 370-40M1120 830q180-85 370-35"/>
+</g>
+<!-- flowers -->
+<g>
+ <g transform="translate(250 790)"><path d="M0 0v95" stroke="#477d4b" stroke-width="5"/><g fill="#fff4e2"><circle cy="-8" r="11"/><circle cx="-13" cy="-20" r="10"/><circle cx="13" cy="-20" r="10"/><circle cx="-12" cy="3" r="10"/><circle cx="12" cy="3" r="10"/></g><circle cy="-9" r="7" fill="#e8bb5f"/></g>
+ <g transform="translate(1350 760) scale(1.3)"><path d="M0 0v95" stroke="#477d4b" stroke-width="5"/><g fill="#fff4e2"><circle cy="-8" r="11"/><circle cx="-13" cy="-20" r="10"/><circle cx="13" cy="-20" r="10"/><circle cx="-12" cy="3" r="10"/><circle cx="12" cy="3" r="10"/></g><circle cy="-9" r="7" fill="#e8bb5f"/></g>
+ <g fill="#f7d9a6"><circle cx="440" cy="850" r="7"/><circle cx="480" cy="900" r="5"/><circle cx="1180" cy="890" r="7"/><circle cx="1450" cy="840" r="6"/></g>
+</g>
+</svg>
